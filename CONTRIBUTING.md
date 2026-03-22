@@ -1,6 +1,6 @@
-# Contributing to Studio Admin
+# Contributing to Realm Music Backstage
 
-Thanks for showing interest in improving **Studio Admin** (repo: `next-shadcn-admin-dashboard`).  
+Thanks for showing interest in improving **Realm Music Backstage** (repo: `next-shadcn-admin-dashboard`).
 This guide will help you set up your environment and understand how to contribute.
 
 ---
